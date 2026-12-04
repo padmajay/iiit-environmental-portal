@@ -79,7 +79,7 @@ def generate_unique_id(complaints):
         return f"ENV-{len(complaints) + 1:04d}"
 
 
-# --- Streamlit UI Setup ---
+# --- Streamlit UI Setup exp---
 initialize_csv()
 st.title("🌱 IIIT Environmental Complaint Portal")
 
